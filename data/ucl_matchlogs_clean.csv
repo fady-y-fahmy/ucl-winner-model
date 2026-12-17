@@ -1,0 +1,217 @@
+Wk,Date,Team,Opponent,Venue,Result,GF,GA,Gls,Sh,SoT,PK,PKatt,Sh_against,SoT_against
+1,2026-09-08,AEK Athens,LASK,Home,W,1,0,1,18,4,0,0,11,3
+1,2026-09-08,Aston Villa,Club Brugge,Away,W,3,2,3,21,9,0,0,14,7
+1,2026-09-08,Club Brugge,Aston Villa,Home,L,2,3,2,14,7,1,1,21,9
+1,2026-09-08,Dortmund,Villarreal,Home,W,3,2,2,18,6,1,1,13,6
+1,2026-09-08,Inter,Real Madrid,Away,L,1,2,1,21,7,0,0,16,8
+1,2026-09-08,LASK,AEK Athens,Away,L,0,1,0,11,3,0,0,18,4
+1,2026-09-08,Lille,Real Betis,Home,L,2,3,2,6,2,0,0,20,5
+1,2026-09-08,Manchester City,Porto,Away,W,2,0,2,20,10,0,0,5,0
+1,2026-09-08,Porto,Manchester City,Home,L,0,2,0,5,0,0,0,20,10
+1,2026-09-08,Real Betis,Lille,Away,W,3,2,3,20,5,0,0,6,2
+1,2026-09-08,Real Madrid,Inter,Home,W,2,1,2,16,8,0,0,21,7
+1,2026-09-08,Villarreal,Dortmund,Away,L,2,3,1,13,6,0,0,18,6
+1,2026-09-09,Arsenal,Napoli,Away,W,1,0,1,26,8,0,0,5,3
+1,2026-09-09,Atlético Madrid,Liverpool,Away,L,1,2,1,9,4,0,0,14,5
+1,2026-09-09,Barcelona,Feyenoord,Home,W,5,1,5,24,9,0,0,4,2
+1,2026-09-09,Feyenoord,Barcelona,Away,L,1,5,1,4,2,0,0,24,9
+1,2026-09-09,Galatasaray,Sporting CP,Away,L,1,3,0,10,3,0,0,8,5
+1,2026-09-09,Liverpool,Atlético Madrid,Home,W,2,1,2,14,5,0,0,9,4
+1,2026-09-09,Napoli,Arsenal,Home,L,0,1,0,5,3,0,0,26,8
+1,2026-09-09,Paris SG,Slovan Bratislava,Home,W,6,1,6,35,14,0,0,9,4
+1,2026-09-09,Slovan Bratislava,Paris SG,Away,L,1,6,1,9,4,0,0,35,14
+1,2026-09-09,Sporting CP,Galatasaray,Home,W,3,1,3,8,5,1,1,10,3
+1,2026-09-09,Stuttgart,Viking,Home,W,3,1,3,17,3,0,0,9,3
+1,2026-09-09,Viking,Stuttgart,Away,L,1,3,1,9,3,0,0,17,3
+1,2026-09-10,Bayern Munich,Bodø/Glimt,Home,W,5,0,5,25,12,0,0,3,0
+1,2026-09-10,Bodø/Glimt,Bayern Munich,Away,L,0,5,0,3,0,0,0,25,12
+1,2026-09-10,Como,RB Leipzig,Home,W,4,1,4,14,6,0,0,14,4
+1,2026-09-10,Fenerbahçe,Roma,Home,D,1,1,1,11,5,0,0,8,3
+1,2026-09-10,Lens,Slavia Prague,Away,W,3,2,3,26,8,0,0,18,5
+1,2026-09-10,Manchester Utd,Sabah FK,Home,W,4,0,4,21,10,0,0,11,0
+1,2026-09-10,PSV,Shakhtar D.,Home,D,1,1,1,10,2,0,0,8,2
+1,2026-09-10,RB Leipzig,Como,Away,L,1,4,1,14,4,0,0,14,6
+1,2026-09-10,Roma,Fenerbahçe,Away,D,1,1,1,8,3,0,0,11,5
+1,2026-09-10,Sabah FK,Manchester Utd,Away,L,0,4,0,11,0,0,0,21,10
+1,2026-09-10,Shakhtar D.,PSV,Away,D,1,1,1,8,2,0,0,10,2
+1,2026-09-10,Slavia Prague,Lens,Home,L,2,3,2,18,5,0,0,26,8
+2,2026-10-13,Arsenal,Lille,Home,W,3,0,3,16,8,0,0,4,0
+2,2026-10-13,Atlético Madrid,Manchester Utd,Home,W,2,0,2,11,5,0,0,9,4
+2,2026-10-13,Barcelona,Galatasaray,Away,W,4,1,4,22,11,0,0,5,3
+2,2026-10-13,Bayern Munich,Viking,Away,D,3,3,3,25,8,1,1,8,5
+2,2026-10-13,Club Brugge,Inter,Away,W,4,3,4,18,8,1,1,30,12
+2,2026-10-13,Galatasaray,Barcelona,Home,L,1,4,1,5,3,0,0,22,11
+2,2026-10-13,Inter,Club Brugge,Home,L,3,4,3,30,12,0,0,18,8
+2,2026-10-13,Lens,Sporting CP,Home,L,0,2,0,21,6,0,0,11,5
+2,2026-10-13,Lille,Arsenal,Away,L,0,3,0,4,0,0,0,16,8
+2,2026-10-13,Manchester Utd,Atlético Madrid,Away,L,0,2,0,9,4,0,0,11,5
+2,2026-10-13,Napoli,Villarreal,Away,L,1,3,1,11,3,0,0,17,4
+2,2026-10-13,PSV,RB Leipzig,Away,L,0,1,0,11,5,0,1,19,7
+2,2026-10-13,RB Leipzig,PSV,Home,W,1,0,1,19,7,0,0,11,5
+2,2026-10-13,Sabah FK,Slavia Prague,Home,W,2,0,2,13,6,0,0,18,8
+2,2026-10-13,Slavia Prague,Sabah FK,Away,L,0,2,0,18,8,0,0,13,6
+2,2026-10-13,Sporting CP,Lens,Away,W,2,0,2,11,5,0,0,21,6
+2,2026-10-13,Viking,Bayern Munich,Home,D,3,3,3,8,5,0,0,25,8
+2,2026-10-13,Villarreal,Napoli,Home,W,3,1,3,17,4,0,0,11,3
+2,2026-10-14,AEK Athens,Shakhtar D.,Away,L,1,3,1,13,3,0,0,12,4
+2,2026-10-14,Aston Villa,Fenerbahçe,Home,W,6,0,6,20,11,1,1,15,4
+2,2026-10-14,Bodø/Glimt,Dortmund,Home,W,1,0,1,11,3,0,0,9,4
+2,2026-10-14,Como,Feyenoord,Away,L,2,3,2,11,5,0,0,13,5
+2,2026-10-14,Dortmund,Bodø/Glimt,Away,L,0,1,0,9,4,0,0,11,3
+2,2026-10-14,Fenerbahçe,Aston Villa,Away,L,0,6,0,15,4,0,0,20,11
+2,2026-10-14,Feyenoord,Como,Home,W,3,2,2,13,5,0,0,11,5
+2,2026-10-14,LASK,Liverpool,Home,L,3,6,3,12,4,0,0,26,9
+2,2026-10-14,Liverpool,LASK,Away,W,6,3,6,26,9,0,0,12,4
+2,2026-10-14,Manchester City,Paris SG,Home,L,2,4,2,27,9,0,0,15,10
+2,2026-10-14,Paris SG,Manchester City,Away,W,4,2,4,15,10,0,1,27,9
+2,2026-10-14,Porto,Real Betis,Away,L,2,3,2,11,5,0,0,17,7
+2,2026-10-14,Real Betis,Porto,Home,W,3,2,3,17,7,1,1,11,5
+2,2026-10-14,Real Madrid,Roma,Away,W,4,3,4,16,8,0,0,14,7
+2,2026-10-14,Roma,Real Madrid,Home,L,3,4,3,14,7,0,0,16,8
+2,2026-10-14,Shakhtar D.,AEK Athens,Home,W,3,1,3,12,4,1,1,13,3
+2,2026-10-14,Slovan Bratislava,Stuttgart,Home,L,0,3,0,15,1,0,0,16,8
+2,2026-10-14,Stuttgart,Slovan Bratislava,Away,W,3,0,2,16,8,0,0,15,1
+3,2026-10-20,AEK Athens,Manchester City,Away,L,1,5,1,11,3,0,0,17,7
+3,2026-10-20,Atlético Madrid,Stuttgart,Away,D,1,1,1,10,3,0,0,18,5
+3,2026-10-20,Barcelona,Paris SG,Away,L,2,4,2,18,5,0,0,22,14
+3,2026-10-20,Bodø/Glimt,Napoli,Away,L,3,4,3,15,6,0,0,17,8
+3,2026-10-20,Dortmund,Sabah FK,Away,W,2,1,2,22,9,0,0,13,4
+3,2026-10-20,Fenerbahçe,Slavia Prague,Home,D,2,2,2,15,4,0,0,15,4
+3,2026-10-20,Liverpool,Villarreal,Home,W,4,3,4,22,7,0,0,14,5
+3,2026-10-20,Manchester City,AEK Athens,Home,W,5,1,5,17,7,0,0,11,3
+3,2026-10-20,Napoli,Bodø/Glimt,Home,W,4,3,3,17,8,0,0,15,6
+3,2026-10-20,PSV,Porto,Away,W,1,0,1,18,3,0,0,14,4
+3,2026-10-20,Paris SG,Barcelona,Home,W,4,2,4,22,14,0,0,18,5
+3,2026-10-20,Porto,PSV,Home,L,0,1,0,14,4,0,0,18,3
+3,2026-10-20,Roma,Slovan Bratislava,Home,W,4,0,4,26,10,1,1,1,0
+3,2026-10-20,Sabah FK,Dortmund,Home,L,1,2,1,13,4,0,0,22,9
+3,2026-10-20,Slavia Prague,Fenerbahçe,Away,D,2,2,2,15,4,0,0,15,4
+3,2026-10-20,Slovan Bratislava,Roma,Away,L,0,4,0,1,0,0,0,26,10
+3,2026-10-20,Stuttgart,Atlético Madrid,Home,D,1,1,1,18,5,0,0,10,3
+3,2026-10-20,Villarreal,Liverpool,Away,L,3,4,3,14,5,0,0,22,7
+3,2026-10-21,Arsenal,Bayern Munich,Away,D,2,2,2,14,5,0,0,13,5
+3,2026-10-21,Aston Villa,Viking,Home,W,3,1,2,21,10,1,1,10,3
+3,2026-10-21,Bayern Munich,Arsenal,Home,D,2,2,2,13,5,1,1,14,5
+3,2026-10-21,Club Brugge,Lens,Home,W,3,0,3,11,5,0,0,19,7
+3,2026-10-21,Como,Manchester Utd,Home,W,4,1,4,11,8,0,0,13,4
+3,2026-10-21,Feyenoord,Real Betis,Away,L,0,1,0,12,2,0,0,23,10
+3,2026-10-21,Galatasaray,Lille,Away,W,4,2,3,10,4,0,0,15,5
+3,2026-10-21,Inter,Shakhtar D.,Home,W,1,0,1,13,5,0,0,12,4
+3,2026-10-21,LASK,Sporting CP,Away,W,3,2,3,11,7,0,0,16,4
+3,2026-10-21,Lens,Club Brugge,Away,L,0,3,0,19,7,0,0,11,5
+3,2026-10-21,Lille,Galatasaray,Home,L,2,4,2,15,5,0,0,10,4
+3,2026-10-21,Manchester Utd,Como,Away,L,1,4,1,13,4,0,0,11,8
+3,2026-10-21,RB Leipzig,Real Madrid,Away,L,1,4,1,11,6,0,0,18,11
+3,2026-10-21,Real Betis,Feyenoord,Home,W,1,0,1,23,10,1,1,12,2
+3,2026-10-21,Real Madrid,RB Leipzig,Home,W,4,1,4,18,11,0,0,11,6
+3,2026-10-21,Shakhtar D.,Inter,Away,L,0,1,0,12,4,0,0,13,5
+3,2026-10-21,Sporting CP,LASK,Home,L,2,3,2,16,4,1,1,11,7
+3,2026-10-21,Viking,Aston Villa,Away,L,1,3,1,10,3,0,0,21,10
+4,2026-11-03,Aston Villa,Barcelona,Away,L,0,3,0,9,1,0,0,16,8
+4,2026-11-03,Atlético Madrid,Bayern Munich,Home,L,0,2,0,9,3,0,0,19,5
+4,2026-11-03,Barcelona,Aston Villa,Home,W,3,0,3,16,8,0,0,9,1
+4,2026-11-03,Bayern Munich,Atlético Madrid,Away,W,2,0,2,19,5,0,0,9,3
+4,2026-11-03,Bodø/Glimt,Lille,Home,D,0,0,0,4,4,0,0,9,2
+4,2026-11-03,Feyenoord,Inter,Home,L,0,3,0,11,2,0,0,11,6
+4,2026-11-03,Galatasaray,Stuttgart,Home,W,2,0,2,13,4,0,0,13,5
+4,2026-11-03,Inter,Feyenoord,Away,W,3,0,3,11,6,0,0,11,2
+4,2026-11-03,LASK,Slovan Bratislava,Home,W,4,0,4,29,10,0,0,7,5
+4,2026-11-03,Lille,Bodø/Glimt,Away,D,0,0,0,9,2,0,0,4,4
+4,2026-11-03,Manchester Utd,Roma,Home,W,3,2,3,15,6,1,1,7,4
+4,2026-11-03,Paris SG,Villarreal,Away,W,6,0,6,22,12,0,0,14,2
+4,2026-11-03,Roma,Manchester Utd,Away,L,2,3,2,7,4,1,1,15,6
+4,2026-11-03,Shakhtar D.,Sporting CP,Home,L,0,1,0,14,4,0,0,11,3
+4,2026-11-03,Slovan Bratislava,LASK,Away,L,0,4,0,7,5,0,0,29,10
+4,2026-11-03,Sporting CP,Shakhtar D.,Away,W,1,0,1,11,3,0,0,14,4
+4,2026-11-03,Stuttgart,Galatasaray,Away,L,0,2,0,13,5,0,0,13,4
+4,2026-11-03,Villarreal,Paris SG,Home,L,0,6,0,14,2,0,0,22,12
+4,2026-11-04,AEK Athens,Real Madrid,Home,L,2,3,2,9,5,0,0,24,8
+4,2026-11-04,Arsenal,Slavia Prague,Away,W,2,1,2,12,5,0,0,18,6
+4,2026-11-04,Club Brugge,PSV,Away,W,2,1,2,10,3,0,0,27,9
+4,2026-11-04,Como,Lens,Away,W,9,1,9,18,12,0,0,11,3
+4,2026-11-04,Dortmund,Real Betis,Home,W,2,1,2,15,6,0,0,11,4
+4,2026-11-04,Fenerbahçe,Liverpool,Home,W,3,2,3,17,6,0,0,22,6
+4,2026-11-04,Lens,Como,Home,L,1,9,1,11,3,0,0,18,12
+4,2026-11-04,Liverpool,Fenerbahçe,Away,L,2,3,2,22,6,0,0,17,6
+4,2026-11-04,Manchester City,RB Leipzig,Away,W,3,2,2,12,5,0,0,14,6
+4,2026-11-04,Napoli,Porto,Away,L,1,4,1,11,6,0,0,19,8
+4,2026-11-04,PSV,Club Brugge,Home,L,1,2,1,27,9,0,0,10,3
+4,2026-11-04,Porto,Napoli,Home,W,4,1,4,19,8,1,1,11,6
+4,2026-11-04,RB Leipzig,Manchester City,Home,L,2,3,2,14,6,0,0,12,5
+4,2026-11-04,Real Betis,Dortmund,Away,L,1,2,1,11,4,0,0,15,6
+4,2026-11-04,Real Madrid,AEK Athens,Away,W,3,2,3,24,8,0,0,9,5
+4,2026-11-04,Sabah FK,Viking,Away,L,1,4,1,16,4,0,0,21,8
+4,2026-11-04,Slavia Prague,Arsenal,Home,L,1,2,1,18,6,0,0,12,5
+4,2026-11-04,Viking,Sabah FK,Home,W,4,1,4,21,8,0,1,16,4
+5,2026-11-24,AEK Athens,Como,Away,L,0,1,0,7,3,0,0,19,4
+5,2026-11-24,Arsenal,Dortmund,Home,D,1,1,1,30,4,0,0,13,4
+5,2026-11-24,Aston Villa,Galatasaray,Away,L,0,1,0,4,0,0,0,9,2
+5,2026-11-24,Bodø/Glimt,LASK,Home,W,1,0,0,9,2,0,0,5,0
+5,2026-11-24,Como,AEK Athens,Home,W,1,0,1,19,4,0,1,7,3
+5,2026-11-24,Dortmund,Arsenal,Away,D,1,1,1,13,4,0,0,30,4
+5,2026-11-24,Feyenoord,Porto,Home,L,0,1,0,21,7,0,0,9,3
+5,2026-11-24,Galatasaray,Aston Villa,Home,W,1,0,1,9,2,0,0,4,0
+5,2026-11-24,LASK,Bodø/Glimt,Away,L,0,1,0,5,0,0,0,9,2
+5,2026-11-24,Lens,RB Leipzig,Away,L,1,3,1,11,3,0,0,16,7
+5,2026-11-24,Manchester City,Napoli,Home,D,2,2,2,18,7,0,0,9,3
+5,2026-11-24,Napoli,Manchester City,Away,D,2,2,2,9,3,0,0,18,7
+5,2026-11-24,PSV,Real Madrid,Away,L,1,5,1,10,1,1,1,24,9
+5,2026-11-24,Porto,Feyenoord,Away,W,1,0,0,9,3,0,0,21,7
+5,2026-11-24,RB Leipzig,Lens,Home,W,3,1,3,16,7,0,0,11,3
+5,2026-11-24,Real Betis,Slovan Bratislava,Away,W,2,0,2,18,6,0,0,12,2
+5,2026-11-24,Real Madrid,PSV,Home,W,5,1,5,24,9,0,0,10,1
+5,2026-11-24,Slovan Bratislava,Real Betis,Home,L,0,2,0,12,2,0,0,18,6
+5,2026-11-25,Atlético Madrid,Viking,Home,W,2,0,2,20,9,0,0,9,1
+5,2026-11-25,Barcelona,Sabah FK,Away,W,4,1,4,25,14,0,0,8,3
+5,2026-11-25,Bayern Munich,Lille,Away,L,1,2,1,12,7,0,0,15,3
+5,2026-11-25,Club Brugge,Liverpool,Home,L,0,3,0,17,5,0,0,13,4
+5,2026-11-25,Fenerbahçe,Shakhtar D.,Away,W,1,0,1,13,5,0,0,8,2
+5,2026-11-25,Inter,Stuttgart,Home,W,2,0,2,20,5,1,1,13,2
+5,2026-11-25,Lille,Bayern Munich,Home,W,2,1,1,15,3,0,0,12,7
+5,2026-11-25,Liverpool,Club Brugge,Away,W,3,0,3,13,4,0,0,17,5
+5,2026-11-25,Manchester Utd,Sporting CP,Away,D,2,2,2,7,2,1,1,11,4
+5,2026-11-25,Paris SG,Roma,Home,D,2,2,2,15,4,1,1,13,4
+5,2026-11-25,Roma,Paris SG,Away,D,2,2,2,13,4,1,1,15,4
+5,2026-11-25,Sabah FK,Barcelona,Home,L,1,4,1,8,3,0,0,25,14
+5,2026-11-25,Shakhtar D.,Fenerbahçe,Home,L,0,1,0,8,2,0,0,13,5
+5,2026-11-25,Slavia Prague,Villarreal,Home,L,0,1,0,13,1,0,0,7,5
+5,2026-11-25,Sporting CP,Manchester Utd,Home,D,2,2,2,11,4,1,2,7,2
+5,2026-11-25,Stuttgart,Inter,Away,L,0,2,0,13,2,0,0,20,5
+5,2026-11-25,Viking,Atlético Madrid,Away,L,0,2,0,9,1,0,0,20,9
+5,2026-11-25,Villarreal,Slavia Prague,Away,W,1,0,1,7,5,0,0,13,1
+6,2026-12-08,AEK Athens,Galatasaray,Home,D,3,3,3,14,5,1,1,23,6
+6,2026-12-08,Aston Villa,Paris SG,Home,D,1,1,1,20,7,0,0,13,1
+6,2026-12-08,Barcelona,Manchester City,Home,W,2,1,2,16,6,0,0,8,6
+6,2026-12-08,Bayern Munich,Slavia Prague,Home,L,3,5,3,23,9,0,0,7,5
+6,2026-12-08,Club Brugge,Napoli,Away,L,1,2,1,19,7,0,0,18,7
+6,2026-12-08,Feyenoord,Viking,Away,L,2,3,2,21,6,0,0,22,8
+6,2026-12-08,Galatasaray,AEK Athens,Away,D,3,3,3,23,6,0,0,14,5
+6,2026-12-08,Manchester City,Barcelona,Away,L,1,2,1,8,6,0,0,16,6
+6,2026-12-08,Manchester Utd,RB Leipzig,Home,D,1,1,1,8,5,0,0,28,7
+6,2026-12-08,Napoli,Club Brugge,Home,W,2,1,2,18,7,1,1,19,7
+6,2026-12-08,Paris SG,Aston Villa,Away,D,1,1,1,13,1,0,0,20,7
+6,2026-12-08,RB Leipzig,Manchester Utd,Away,D,1,1,1,28,7,0,0,8,5
+6,2026-12-08,Roma,Sporting CP,Home,D,0,0,0,13,3,0,0,13,4
+6,2026-12-08,Sabah FK,Villarreal,Away,L,2,4,2,14,6,0,0,25,10
+6,2026-12-08,Slavia Prague,Bayern Munich,Away,W,5,3,5,7,5,0,0,23,9
+6,2026-12-08,Sporting CP,Roma,Away,D,0,0,0,13,4,0,0,13,3
+6,2026-12-08,Viking,Feyenoord,Home,W,3,2,3,22,8,0,0,21,6
+6,2026-12-08,Villarreal,Sabah FK,Home,W,4,2,4,25,10,0,0,14,6
+6,2026-12-09,Arsenal,Real Madrid,Home,L,2,4,2,17,3,0,0,11,6
+6,2026-12-09,Atlético Madrid,PSV,Away,D,1,1,1,15,5,1,1,9,2
+6,2026-12-09,Bodø/Glimt,Lens,Away,L,0,4,0,12,2,0,0,14,7
+6,2026-12-09,Como,Real Betis,Away,D,0,0,0,14,3,0,0,10,0
+6,2026-12-09,Dortmund,Inter,Home,W,2,1,2,9,5,1,1,11,4
+6,2026-12-09,Fenerbahçe,LASK,Away,D,2,2,2,23,5,0,0,16,6
+6,2026-12-09,Inter,Dortmund,Away,L,1,2,1,11,4,0,0,9,5
+6,2026-12-09,LASK,Fenerbahçe,Home,D,2,2,2,16,6,0,0,23,5
+6,2026-12-09,Lens,Bodø/Glimt,Home,W,4,0,4,14,7,0,0,12,2
+6,2026-12-09,Lille,Stuttgart,Away,W,1,0,1,13,5,0,0,12,0
+6,2026-12-09,Liverpool,Porto,Home,L,1,2,1,21,7,0,0,14,3
+6,2026-12-09,PSV,Atlético Madrid,Home,D,1,1,1,9,2,0,0,15,5
+6,2026-12-09,Porto,Liverpool,Away,W,2,1,2,14,3,0,0,21,7
+6,2026-12-09,Real Betis,Como,Home,D,0,0,0,10,0,0,0,14,3
+6,2026-12-09,Real Madrid,Arsenal,Away,W,4,2,4,11,6,0,0,17,3
+6,2026-12-09,Shakhtar D.,Slovan Bratislava,Away,W,3,0,3,20,7,0,0,8,1
+6,2026-12-09,Slovan Bratislava,Shakhtar D.,Home,L,0,3,0,8,1,0,0,20,7
+6,2026-12-09,Stuttgart,Lille,Home,L,0,1,0,12,0,0,0,13,5

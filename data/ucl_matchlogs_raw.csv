@@ -1,0 +1,217 @@
+Team,Date,Time,Round,Day,Venue,Result,GF,GA,Opponent,Gls,Sh,SoT,SoT%,G/Sh,G/SoT,PK,PKatt
+Barcelona,2026-09-09,18:45 (12:45),League phase,Wed,Home,W,5,1,nl Feyenoord,5,24,9,37.5,0.21,0.56,0,0
+Barcelona,2026-10-13,22:00 (15:00),League phase,Tue,Away,W,4,1,tr Galatasaray,4,22,11,50.0,0.18,0.36,0,0
+Barcelona,2026-10-20,21:00 (15:00),League phase,Tue,Away,L,2,4,fr Paris SG,2,18,5,27.8,0.11,0.40,0,0
+Barcelona,2026-11-03,21:00 (15:00),League phase,Tue,Home,W,3,0,eng Aston Villa,3,16,8,50.0,0.19,0.38,0,0
+Barcelona,2026-11-25,21:45 (12:45),League phase,Wed,Away,W,4,1,az Sabah FK,4,25,14,56.0,0.16,0.29,0,0
+Barcelona,2026-12-08,21:00 (15:00),League phase,Tue,Home,W,2,1,eng Manchester City,2,16,6,37.5,0.13,0.33,0,0
+Real Madrid,2026-09-08,21:00 (15:00),League phase,Tue,Home,W,2,1,it Inter,2,16,8,50.0,0.13,0.25,0,0
+Real Madrid,2026-10-14,21:00 (15:00),League phase,Wed,Away,W,4,3,it Roma,4,16,8,50.0,0.25,0.50,0,0
+Real Madrid,2026-10-21,21:00 (15:00),League phase,Wed,Home,W,4,1,de RB Leipzig,4,18,11,61.1,0.22,0.36,0,0
+Real Madrid,2026-11-04,19:45 (12:45),League phase,Wed,Away,W,3,2,gr AEK Athens,3,24,8,33.3,0.13,0.38,0,0
+Real Madrid,2026-11-24,21:00 (15:00),League phase,Tue,Home,W,5,1,nl PSV,5,24,9,37.5,0.21,0.56,0,0
+Real Madrid,2026-12-09,20:00 (15:00),League phase,Wed,Away,W,4,2,eng Arsenal,4,11,6,54.5,0.36,0.67,0,0
+Paris Saint-Germain,2026-09-09,21:00 (15:00),League phase,Wed,Home,W,6,1,sk Slovan Bratislava,6,35,14,40.0,0.17,0.43,0,0
+Paris Saint-Germain,2026-10-14,20:00 (15:00),League phase,Wed,Away,W,4,2,eng Manchester City,4,15,10,66.7,0.27,0.40,0,1
+Paris Saint-Germain,2026-10-20,21:00 (15:00),League phase,Tue,Home,W,4,2,es Barcelona,4,22,14,63.6,0.18,0.29,0,0
+Paris Saint-Germain,2026-11-03,21:00 (15:00),League phase,Tue,Away,W,6,0,es Villarreal,6,22,12,54.5,0.27,0.50,0,0
+Paris Saint-Germain,2026-11-25,21:00 (15:00),League phase,Wed,Home,D,2,2,it Roma,2,15,4,26.7,0.13,0.50,1,1
+Paris Saint-Germain,2026-12-08,20:00 (15:00),League phase,Tue,Away,D,1,1,eng Aston Villa,1,13,1,7.7,0.08,1.00,0,0
+Como,2026-09-10,21:00 (15:00),League phase,Thu,Home,W,4,1,de RB Leipzig,4,14,6,42.9,0.29,0.67,0,0
+Como,2026-10-14,18:45 (12:45),League phase,Wed,Away,L,2,3,nl Feyenoord,2,11,5,45.5,0.18,0.40,0,0
+Como,2026-10-21,18:45 (12:45),League phase,Wed,Home,W,4,1,eng Manchester Utd,4,11,8,72.7,0.36,0.50,0,0
+Como,2026-11-04,21:00 (15:00),League phase,Wed,Away,W,9,1,fr Lens,9,18,12,66.7,0.50,0.75,0,0
+Como,2026-11-24,21:00 (15:00),League phase,Tue,Home,W,1,0,gr AEK Athens,1,19,4,21.1,0.05,0.25,0,1
+Como,2026-12-09,18:45 (12:45),League phase,Wed,Away,D,0,0,es Real Betis,0,14,3,21.4,0.00,0.00,0,0
+Real Betis,2026-09-08,21:00 (15:00),League phase,Tue,Away,W,3,2,fr Lille,3,20,5,25.0,0.15,0.60,0,0
+Real Betis,2026-10-14,21:00 (15:00),League phase,Wed,Home,W,3,2,pt Porto,3,17,7,41.2,0.18,0.43,1,1
+Real Betis,2026-10-21,21:00 (15:00),League phase,Wed,Home,W,1,0,nl Feyenoord,1,23,10,43.5,0.04,0.10,1,1
+Real Betis,2026-11-04,21:00 (15:00),League phase,Wed,Away,L,1,2,de Dortmund,1,11,4,36.4,0.09,0.25,0,0
+Real Betis,2026-11-24,21:00 (15:00),League phase,Tue,Away,W,2,0,sk Slovan Bratislava,2,18,6,33.3,0.11,0.33,0,0
+Real Betis,2026-12-09,18:45 (12:45),League phase,Wed,Home,D,0,0,it Como,0,10,0,0.0,0.00,,0,0
+Dortmund,2026-09-08,21:00 (15:00),League phase,Tue,Home,W,3,2,es Villarreal,2,18,6,33.3,0.11,0.33,1,1
+Dortmund,2026-10-14,21:00 (15:00),League phase,Wed,Away,L,0,1,no Bodø/Glimt,0,9,4,44.4,0.00,0.00,0,0
+Dortmund,2026-10-20,20:45 (12:45),League phase,Tue,Away,W,2,1,az Sabah FK,2,22,9,40.9,0.09,0.22,0,0
+Dortmund,2026-11-04,21:00 (15:00),League phase,Wed,Home,W,2,1,es Real Betis,2,15,6,40.0,0.13,0.33,0,0
+Dortmund,2026-11-24,20:00 (15:00),League phase,Tue,Away,D,1,1,eng Arsenal,1,13,4,30.8,0.08,0.25,0,0
+Dortmund,2026-12-09,21:00 (15:00),League phase,Wed,Home,W,2,1,it Inter,2,9,5,55.6,0.22,0.40,1,1
+Liverpool,2026-09-09,20:00 (15:00),League phase,Wed,Home,W,2,1,es Atlético Madrid,2,14,5,35.7,0.14,0.40,0,0
+Liverpool,2026-10-14,18:45 (12:45),League phase,Wed,Away,W,6,3,at LASK,6,26,9,34.6,0.23,0.67,0,0
+Liverpool,2026-10-20,20:00 (15:00),League phase,Tue,Home,W,4,3,es Villarreal,4,22,7,31.8,0.18,0.57,0,0
+Liverpool,2026-11-04,20:45 (12:45),League phase,Wed,Away,L,2,3,tr Fenerbahçe,2,22,6,27.3,0.09,0.33,0,0
+Liverpool,2026-11-25,21:00 (15:00),League phase,Wed,Away,W,3,0,be Club Brugge,3,13,4,30.8,0.23,0.75,0,0
+Liverpool,2026-12-09,20:00 (15:00),League phase,Wed,Home,L,1,2,pt Porto,1,21,7,33.3,0.05,0.14,0,0
+Sporting CP,2026-09-09,20:00 (15:00),League phase,Wed,Home,W,3,1,tr Galatasaray,3,8,5,62.5,0.38,0.60,1,1
+Sporting CP,2026-10-13,18:45 (12:45),League phase,Tue,Away,W,2,0,fr Lens,2,11,5,45.5,0.18,0.40,0,0
+Sporting CP,2026-10-21,20:00 (15:00),League phase,Wed,Home,L,2,3,at LASK,2,16,4,25.0,0.13,0.50,1,1
+Sporting CP,2026-11-03,17:45 (12:45),League phase,Tue,Away,W,1,0,ua Shakhtar D.,1,11,3,27.3,0.09,0.33,0,0
+Sporting CP,2026-11-25,20:00 (15:00),League phase,Wed,Home,D,2,2,eng Manchester Utd,2,11,4,36.4,0.18,0.50,1,2
+Sporting CP,2026-12-08,21:00 (15:00),League phase,Tue,Away,D,0,0,it Roma,0,13,4,30.8,0.00,0.00,0,0
+Arsenal,2026-09-09,21:00 (15:00),League phase,Wed,Away,W,1,0,it Napoli,1,26,8,30.8,0.04,0.13,0,0
+Arsenal,2026-10-13,20:00 (15:00),League phase,Tue,Home,W,3,0,fr Lille,3,16,8,50.0,0.19,0.38,0,0
+Arsenal,2026-10-21,21:00 (15:00),League phase,Wed,Away,D,2,2,de Bayern Munich,2,14,5,35.7,0.14,0.40,0,0
+Arsenal,2026-11-04,21:00 (15:00),League phase,Wed,Away,W,2,1,cz Slavia Prague,2,12,5,41.7,0.17,0.40,0,0
+Arsenal,2026-11-24,20:00 (15:00),League phase,Tue,Home,D,1,1,de Dortmund,1,30,4,13.3,0.03,0.25,0,0
+Arsenal,2026-12-09,20:00 (15:00),League phase,Wed,Home,L,2,4,es Real Madrid,2,17,3,17.6,0.12,0.67,0,0
+Aston Villa,2026-09-08,18:45 (12:45),League phase,Tue,Away,W,3,2,be Club Brugge,3,21,9,42.9,0.14,0.33,0,0
+Aston Villa,2026-10-14,20:00 (15:00),League phase,Wed,Home,W,6,0,tr Fenerbahçe,6,20,11,55.0,0.30,0.55,1,1
+Aston Villa,2026-10-21,20:00 (15:00),League phase,Wed,Home,W,3,1,no Viking,2,21,10,47.6,0.10,0.20,1,1
+Aston Villa,2026-11-03,21:00 (15:00),League phase,Tue,Away,L,0,3,es Barcelona,0,9,1,11.1,0.00,0.00,0,0
+Aston Villa,2026-11-24,20:45 (12:45),League phase,Tue,Away,L,0,1,tr Galatasaray,0,4,0,0.0,0.00,,0,0
+Aston Villa,2026-12-08,20:00 (15:00),League phase,Tue,Home,D,1,1,fr Paris SG,1,20,7,35.0,0.05,0.14,0,0
+Manchester City,2026-09-08,20:00 (15:00),League phase,Tue,Away,W,2,0,pt Porto,2,20,10,50.0,0.10,0.20,0,0
+Manchester City,2026-10-14,20:00 (15:00),League phase,Wed,Home,L,2,4,fr Paris SG,2,27,9,33.3,0.07,0.22,0,0
+Manchester City,2026-10-20,20:00 (15:00),League phase,Tue,Home,W,5,1,gr AEK Athens,5,17,7,41.2,0.29,0.71,0,0
+Manchester City,2026-11-04,21:00 (15:00),League phase,Wed,Away,W,3,2,de RB Leipzig,2,12,5,41.7,0.17,0.40,0,0
+Manchester City,2026-11-24,20:00 (15:00),League phase,Tue,Home,D,2,2,it Napoli,2,18,7,38.9,0.11,0.29,0,0
+Manchester City,2026-12-08,21:00 (15:00),League phase,Tue,Away,L,1,2,es Barcelona,1,8,6,75.0,0.13,0.17,0,0
+Galatasaray,2026-09-09,20:00 (15:00),League phase,Wed,Away,L,1,3,pt Sporting CP,0,10,3,30.0,0.00,0.00,0,0
+Galatasaray,2026-10-13,22:00 (15:00),League phase,Tue,Home,L,1,4,es Barcelona,1,5,3,60.0,0.20,0.33,0,0
+Galatasaray,2026-10-21,18:45 (12:45),League phase,Wed,Away,W,4,2,fr Lille,3,10,4,40.0,0.30,0.75,0,0
+Galatasaray,2026-11-03,20:45 (12:45),League phase,Tue,Home,W,2,0,de Stuttgart,2,13,4,30.8,0.15,0.50,0,0
+Galatasaray,2026-11-24,20:45 (12:45),League phase,Tue,Home,W,1,0,eng Aston Villa,1,9,2,22.2,0.11,0.50,0,0
+Galatasaray,2026-12-08,22:00 (15:00),League phase,Tue,Away,D,3,3,gr AEK Athens,3,23,6,26.1,0.13,0.50,0,0
+Internazionale,2026-09-08,21:00 (15:00),League phase,Tue,Away,L,1,2,es Real Madrid,1,21,7,33.3,0.05,0.14,0,0
+Internazionale,2026-10-13,21:00 (15:00),League phase,Tue,Home,L,3,4,be Club Brugge,3,30,12,40.0,0.10,0.25,0,0
+Internazionale,2026-10-21,21:00 (15:00),League phase,Wed,Home,W,1,0,ua Shakhtar D.,1,13,5,38.5,0.08,0.20,0,0
+Internazionale,2026-11-03,21:00 (15:00),League phase,Tue,Away,W,3,0,nl Feyenoord,3,11,6,54.5,0.27,0.50,0,0
+Internazionale,2026-11-25,21:00 (15:00),League phase,Wed,Home,W,2,0,de Stuttgart,2,20,5,25.0,0.10,0.40,1,1
+Internazionale,2026-12-09,21:00 (15:00),League phase,Wed,Away,L,1,2,de Dortmund,1,11,4,36.4,0.09,0.25,0,0
+Porto,2026-09-08,20:00 (15:00),League phase,Tue,Home,L,0,2,eng Manchester City,0,5,0,0.0,0.00,,0,0
+Porto,2026-10-14,21:00 (15:00),League phase,Wed,Away,L,2,3,es Real Betis,2,11,5,45.5,0.18,0.40,0,0
+Porto,2026-10-20,20:00 (15:00),League phase,Tue,Home,L,0,1,nl PSV,0,14,4,28.6,0.00,0.00,0,0
+Porto,2026-11-04,20:00 (15:00),League phase,Wed,Home,W,4,1,it Napoli,4,19,8,42.1,0.21,0.50,1,1
+Porto,2026-11-24,21:00 (15:00),League phase,Tue,Away,W,1,0,nl Feyenoord,0,9,3,33.3,0.00,0.00,0,0
+Porto,2026-12-09,20:00 (15:00),League phase,Wed,Away,W,2,1,eng Liverpool,2,14,3,21.4,0.14,0.67,0,0
+Club Brugge,2026-09-08,18:45 (12:45),League phase,Tue,Home,L,2,3,eng Aston Villa,2,14,7,50.0,0.14,0.29,1,1
+Club Brugge,2026-10-13,21:00 (15:00),League phase,Tue,Away,W,4,3,it Inter,4,18,8,44.4,0.22,0.50,1,1
+Club Brugge,2026-10-21,21:00 (15:00),League phase,Wed,Home,W,3,0,fr Lens,3,11,5,45.5,0.27,0.60,0,0
+Club Brugge,2026-11-04,21:00 (15:00),League phase,Wed,Away,W,2,1,nl PSV,2,10,3,30.0,0.20,0.67,0,0
+Club Brugge,2026-11-25,21:00 (15:00),League phase,Wed,Home,L,0,3,eng Liverpool,0,17,5,29.4,0.00,0.00,0,0
+Club Brugge,2026-12-08,21:00 (15:00),League phase,Tue,Away,L,1,2,it Napoli,1,19,7,36.8,0.05,0.14,0,0
+Villarreal,2026-09-08,21:00 (15:00),League phase,Tue,Away,L,2,3,de Dortmund,1,13,6,46.2,0.08,0.17,0,0
+Villarreal,2026-10-13,21:00 (15:00),League phase,Tue,Home,W,3,1,it Napoli,3,17,4,23.5,0.18,0.75,0,0
+Villarreal,2026-10-20,20:00 (15:00),League phase,Tue,Away,L,3,4,eng Liverpool,3,14,5,35.7,0.21,0.60,0,0
+Villarreal,2026-11-03,21:00 (15:00),League phase,Tue,Home,L,0,6,fr Paris SG,0,14,2,14.3,0.00,0.00,0,0
+Villarreal,2026-11-25,18:45 (12:45),League phase,Wed,Away,W,1,0,cz Slavia Prague,1,7,5,71.4,0.14,0.20,0,0
+Villarreal,2026-12-08,18:45 (12:45),League phase,Tue,Home,W,4,2,az Sabah FK,4,25,10,40.0,0.16,0.40,0,0
+Fenerbahçe,2026-09-10,19:45 (12:45),League phase,Thu,Home,D,1,1,it Roma,1,11,5,45.5,0.09,0.20,0,0
+Fenerbahçe,2026-10-14,20:00 (15:00),League phase,Wed,Away,L,0,6,eng Aston Villa,0,15,4,26.7,0.00,0.00,0,0
+Fenerbahçe,2026-10-20,19:45 (12:45),League phase,Tue,Home,D,2,2,cz Slavia Prague,2,15,4,26.7,0.13,0.50,0,0
+Fenerbahçe,2026-11-04,20:45 (12:45),League phase,Wed,Home,W,3,2,eng Liverpool,3,17,6,35.3,0.18,0.50,0,0
+Fenerbahçe,2026-11-25,20:00 (15:00),League phase,Wed,Away,W,1,0,ua Shakhtar D.,1,13,5,38.5,0.08,0.20,0,0
+Fenerbahçe,2026-12-09,21:00 (15:00),League phase,Wed,Away,D,2,2,at LASK,2,23,5,21.7,0.09,0.40,0,0
+Bayern Munich,2026-09-10,21:00 (15:00),League phase,Thu,Home,W,5,0,no Bodø/Glimt,5,25,12,48.0,0.20,0.42,0,0
+Bayern Munich,2026-10-13,21:00 (15:00),League phase,Tue,Away,D,3,3,no Viking,3,25,8,32.0,0.12,0.38,1,1
+Bayern Munich,2026-10-21,21:00 (15:00),League phase,Wed,Home,D,2,2,eng Arsenal,2,13,5,38.5,0.15,0.40,1,1
+Bayern Munich,2026-11-03,21:00 (15:00),League phase,Tue,Away,W,2,0,es Atlético Madrid,2,19,5,26.3,0.11,0.40,0,0
+Bayern Munich,2026-11-25,21:00 (15:00),League phase,Wed,Away,L,1,2,fr Lille,1,12,7,58.3,0.08,0.14,0,0
+Bayern Munich,2026-12-08,21:00 (15:00),League phase,Tue,Home,L,3,5,cz Slavia Prague,3,23,9,39.1,0.13,0.33,0,0
+Atlético Madrid,2026-09-09,20:00 (15:00),League phase,Wed,Away,L,1,2,eng Liverpool,1,9,4,44.4,0.11,0.25,0,0
+Atlético Madrid,2026-10-13,21:00 (15:00),League phase,Tue,Home,W,2,0,eng Manchester Utd,2,11,5,45.5,0.18,0.40,0,0
+Atlético Madrid,2026-10-20,21:00 (15:00),League phase,Tue,Away,D,1,1,de Stuttgart,1,10,3,30.0,0.10,0.33,0,0
+Atlético Madrid,2026-11-03,21:00 (15:00),League phase,Tue,Home,L,0,2,de Bayern Munich,0,9,3,33.3,0.00,0.00,0,0
+Atlético Madrid,2026-11-25,21:00 (15:00),League phase,Wed,Home,W,2,0,no Viking,2,20,9,45.0,0.10,0.22,0,0
+Atlético Madrid,2026-12-09,21:00 (15:00),League phase,Wed,Away,D,1,1,nl PSV,1,15,5,33.3,0.07,0.20,1,1
+Manchester United,2026-09-10,20:00 (15:00),League phase,Thu,Home,W,4,0,az Sabah FK,4,21,10,47.6,0.19,0.40,0,0
+Manchester United,2026-10-13,21:00 (15:00),League phase,Tue,Away,L,0,2,es Atlético Madrid,0,9,4,44.4,0.00,0.00,0,0
+Manchester United,2026-10-21,18:45 (12:45),League phase,Wed,Away,L,1,4,it Como,1,13,4,30.8,0.08,0.25,0,0
+Manchester United,2026-11-03,20:00 (15:00),League phase,Tue,Home,W,3,2,it Roma,3,15,6,40.0,0.20,0.50,1,1
+Manchester United,2026-11-25,20:00 (15:00),League phase,Wed,Away,D,2,2,pt Sporting CP,2,7,2,28.6,0.29,1.00,1,1
+Manchester United,2026-12-08,20:00 (15:00),League phase,Tue,Home,D,1,1,de RB Leipzig,1,8,5,62.5,0.13,0.20,0,0
+Shakhtar Donetsk,2026-09-10,18:45 (12:45),League phase,Thu,Away,D,1,1,nl PSV,1,8,2,25.0,0.13,0.50,0,0
+Shakhtar Donetsk,2026-10-14,20:00 (15:00),League phase,Wed,Home,W,3,1,gr AEK Athens,3,12,4,33.3,0.25,0.75,1,1
+Shakhtar Donetsk,2026-10-21,21:00 (15:00),League phase,Wed,Away,L,0,1,it Inter,0,12,4,33.3,0.00,0.00,0,0
+Shakhtar Donetsk,2026-11-03,17:45 (12:45),League phase,Tue,Home,L,0,1,pt Sporting CP,0,14,4,28.6,0.00,0.00,0,0
+Shakhtar Donetsk,2026-11-25,20:00 (15:00),League phase,Wed,Home,L,0,1,tr Fenerbahçe,0,8,2,25.0,0.00,0.00,0,0
+Shakhtar Donetsk,2026-12-09,18:45 (12:45),League phase,Wed,Away,W,3,0,sk Slovan Bratislava,3,20,7,35.0,0.15,0.43,0,0
+LASK,2026-09-08,19:45 (12:45),League phase,Tue,Away,L,0,1,gr AEK Athens,0,11,3,27.3,0.00,0.00,0,0
+LASK,2026-10-14,18:45 (12:45),League phase,Wed,Home,L,3,6,eng Liverpool,3,12,4,33.3,0.25,0.75,0,0
+LASK,2026-10-21,20:00 (15:00),League phase,Wed,Away,W,3,2,pt Sporting CP,3,11,7,63.6,0.27,0.43,0,0
+LASK,2026-11-03,21:00 (15:00),League phase,Tue,Home,W,4,0,sk Slovan Bratislava,4,29,10,34.5,0.14,0.40,0,0
+LASK,2026-11-24,18:45 (12:45),League phase,Tue,Away,L,0,1,no Bodø/Glimt,0,5,0,0.0,0.00,,0,0
+LASK,2026-12-09,21:00 (15:00),League phase,Wed,Home,D,2,2,tr Fenerbahçe,2,16,6,37.5,0.13,0.33,0,0
+Stuttgart,2026-09-09,18:45 (12:45),League phase,Wed,Home,W,3,1,no Viking,3,17,3,17.6,0.18,1.00,0,0
+Stuttgart,2026-10-14,21:00 (15:00),League phase,Wed,Away,W,3,0,sk Slovan Bratislava,2,16,8,50.0,0.13,0.25,0,0
+Stuttgart,2026-10-20,21:00 (15:00),League phase,Tue,Home,D,1,1,es Atlético Madrid,1,18,5,27.8,0.06,0.20,0,0
+Stuttgart,2026-11-03,20:45 (12:45),League phase,Tue,Away,L,0,2,tr Galatasaray,0,13,5,38.5,0.00,0.00,0,0
+Stuttgart,2026-11-25,21:00 (15:00),League phase,Wed,Away,L,0,2,it Inter,0,13,2,15.4,0.00,0.00,0,0
+Stuttgart,2026-12-09,21:00 (15:00),League phase,Wed,Home,L,0,1,fr Lille,0,12,0,0.0,0.00,,0,0
+Viking,2026-09-09,18:45 (12:45),League phase,Wed,Away,L,1,3,de Stuttgart,1,9,3,33.3,0.11,0.33,0,0
+Viking,2026-10-13,21:00 (15:00),League phase,Tue,Home,D,3,3,de Bayern Munich,3,8,5,62.5,0.38,0.60,0,0
+Viking,2026-10-21,20:00 (15:00),League phase,Wed,Away,L,1,3,eng Aston Villa,1,10,3,30.0,0.10,0.33,0,0
+Viking,2026-11-04,21:00 (15:00),League phase,Wed,Home,W,4,1,az Sabah FK,4,21,8,38.1,0.19,0.50,0,1
+Viking,2026-11-25,21:00 (15:00),League phase,Wed,Away,L,0,2,es Atlético Madrid,0,9,1,11.1,0.00,0.00,0,0
+Viking,2026-12-08,18:45 (12:45),League phase,Tue,Home,W,3,2,nl Feyenoord,3,22,8,36.4,0.14,0.38,0,0
+Napoli,2026-09-09,21:00 (15:00),League phase,Wed,Home,L,0,1,eng Arsenal,0,5,3,60.0,0.00,0.00,0,0
+Napoli,2026-10-13,21:00 (15:00),League phase,Tue,Away,L,1,3,es Villarreal,1,11,3,27.3,0.09,0.33,0,0
+Napoli,2026-10-20,21:00 (15:00),League phase,Tue,Home,W,4,3,no Bodø/Glimt,3,17,8,47.1,0.18,0.38,0,0
+Napoli,2026-11-04,20:00 (15:00),League phase,Wed,Away,L,1,4,pt Porto,1,11,6,54.5,0.09,0.17,0,0
+Napoli,2026-11-24,20:00 (15:00),League phase,Tue,Away,D,2,2,eng Manchester City,2,9,3,33.3,0.22,0.67,0,0
+Napoli,2026-12-08,21:00 (15:00),League phase,Tue,Home,W,2,1,be Club Brugge,2,18,7,38.9,0.11,0.29,1,1
+RB Leipzig,2026-09-10,21:00 (15:00),League phase,Thu,Away,L,1,4,it Como,1,14,4,28.6,0.07,0.25,0,0
+RB Leipzig,2026-10-13,21:00 (15:00),League phase,Tue,Home,W,1,0,nl PSV,1,19,7,36.8,0.05,0.14,0,0
+RB Leipzig,2026-10-21,21:00 (15:00),League phase,Wed,Away,L,1,4,es Real Madrid,1,11,6,54.5,0.09,0.17,0,0
+RB Leipzig,2026-11-04,21:00 (15:00),League phase,Wed,Home,L,2,3,eng Manchester City,2,14,6,42.9,0.14,0.33,0,0
+RB Leipzig,2026-11-24,21:00 (15:00),League phase,Tue,Home,W,3,1,fr Lens,3,16,7,43.8,0.19,0.43,0,0
+RB Leipzig,2026-12-08,20:00 (15:00),League phase,Tue,Away,D,1,1,eng Manchester Utd,1,28,7,25.0,0.04,0.14,0,0
+Lille,2026-09-08,21:00 (15:00),League phase,Tue,Home,L,2,3,es Real Betis,2,6,2,33.3,0.33,1.00,0,0
+Lille,2026-10-13,20:00 (15:00),League phase,Tue,Away,L,0,3,eng Arsenal,0,4,0,0.0,0.00,,0,0
+Lille,2026-10-21,18:45 (12:45),League phase,Wed,Home,L,2,4,tr Galatasaray,2,15,5,33.3,0.13,0.40,0,0
+Lille,2026-11-03,21:00 (15:00),League phase,Tue,Away,D,0,0,no Bodø/Glimt,0,9,2,22.2,0.00,0.00,0,0
+Lille,2026-11-25,21:00 (15:00),League phase,Wed,Home,W,2,1,de Bayern Munich,1,15,3,20.0,0.07,0.33,0,0
+Lille,2026-12-09,21:00 (15:00),League phase,Wed,Away,W,1,0,de Stuttgart,1,13,5,38.5,0.08,0.20,0,0
+Bodø/Glimt,2026-09-10,21:00 (15:00),League phase,Thu,Away,L,0,5,de Bayern Munich,0,3,0,0.0,0.00,,0,0
+Bodø/Glimt,2026-10-14,21:00 (15:00),League phase,Wed,Home,W,1,0,de Dortmund,1,11,3,27.3,0.09,0.33,0,0
+Bodø/Glimt,2026-10-20,21:00 (15:00),League phase,Tue,Away,L,3,4,it Napoli,3,15,6,40.0,0.20,0.50,0,0
+Bodø/Glimt,2026-11-03,21:00 (15:00),League phase,Tue,Home,D,0,0,fr Lille,0,4,4,100.0,0.00,0.00,0,0
+Bodø/Glimt,2026-11-24,18:45 (12:45),League phase,Tue,Home,W,1,0,at LASK,0,9,2,22.2,0.00,0.00,0,0
+Bodø/Glimt,2026-12-09,21:00 (15:00),League phase,Wed,Away,L,0,4,fr Lens,0,12,2,16.7,0.00,0.00,0,0
+Roma,2026-09-10,19:45 (12:45),League phase,Thu,Away,D,1,1,tr Fenerbahçe,1,8,3,37.5,0.13,0.33,0,0
+Roma,2026-10-14,21:00 (15:00),League phase,Wed,Home,L,3,4,es Real Madrid,3,14,7,50.0,0.21,0.43,0,0
+Roma,2026-10-20,21:00 (15:00),League phase,Tue,Home,W,4,0,sk Slovan Bratislava,4,26,10,38.5,0.15,0.40,1,1
+Roma,2026-11-03,20:00 (15:00),League phase,Tue,Away,L,2,3,eng Manchester Utd,2,7,4,57.1,0.29,0.50,1,1
+Roma,2026-11-25,21:00 (15:00),League phase,Wed,Away,D,2,2,fr Paris SG,2,13,4,30.8,0.15,0.50,1,1
+Roma,2026-12-08,21:00 (15:00),League phase,Tue,Home,D,0,0,pt Sporting CP,0,13,3,23.1,0.00,0.00,0,0
+Lens,2026-09-10,21:00 (15:00),League phase,Thu,Away,W,3,2,cz Slavia Prague,3,26,8,30.8,0.12,0.38,0,0
+Lens,2026-10-13,18:45 (12:45),League phase,Tue,Home,L,0,2,pt Sporting CP,0,21,6,28.6,0.00,0.00,0,0
+Lens,2026-10-21,21:00 (15:00),League phase,Wed,Away,L,0,3,be Club Brugge,0,19,7,36.8,0.00,0.00,0,0
+Lens,2026-11-04,21:00 (15:00),League phase,Wed,Home,L,1,9,it Como,1,11,3,27.3,0.09,0.33,0,0
+Lens,2026-11-24,21:00 (15:00),League phase,Tue,Away,L,1,3,de RB Leipzig,1,11,3,27.3,0.09,0.33,0,0
+Lens,2026-12-09,21:00 (15:00),League phase,Wed,Home,W,4,0,no Bodø/Glimt,4,14,7,50.0,0.29,0.57,0,0
+PSV Eindhoven,2026-09-10,18:45 (12:45),League phase,Thu,Home,D,1,1,ua Shakhtar D.,1,10,2,20.0,0.10,0.50,0,0
+PSV Eindhoven,2026-10-13,21:00 (15:00),League phase,Tue,Away,L,0,1,de RB Leipzig,0,11,5,45.5,0.00,0.00,0,1
+PSV Eindhoven,2026-10-20,20:00 (15:00),League phase,Tue,Away,W,1,0,pt Porto,1,18,3,16.7,0.06,0.33,0,0
+PSV Eindhoven,2026-11-04,21:00 (15:00),League phase,Wed,Home,L,1,2,be Club Brugge,1,27,9,33.3,0.04,0.11,0,0
+PSV Eindhoven,2026-11-24,21:00 (15:00),League phase,Tue,Away,L,1,5,es Real Madrid,1,10,1,10.0,0.10,1.00,1,1
+PSV Eindhoven,2026-12-09,21:00 (15:00),League phase,Wed,Home,D,1,1,es Atlético Madrid,1,9,2,22.2,0.11,0.50,0,0
+Slavia Prague,2026-09-10,21:00 (15:00),League phase,Thu,Home,L,2,3,fr Lens,2,18,5,27.8,0.11,0.40,0,0
+Slavia Prague,2026-10-13,20:45 (12:45),League phase,Tue,Away,L,0,2,az Sabah FK,0,18,8,44.4,0.00,0.00,0,0
+Slavia Prague,2026-10-20,19:45 (12:45),League phase,Tue,Away,D,2,2,tr Fenerbahçe,2,15,4,26.7,0.13,0.50,0,0
+Slavia Prague,2026-11-04,21:00 (15:00),League phase,Wed,Home,L,1,2,eng Arsenal,1,18,6,33.3,0.06,0.17,0,0
+Slavia Prague,2026-11-25,18:45 (12:45),League phase,Wed,Home,L,0,1,es Villarreal,0,13,1,7.7,0.00,0.00,0,0
+Slavia Prague,2026-12-08,21:00 (15:00),League phase,Tue,Away,W,5,3,de Bayern Munich,5,7,5,71.4,0.71,1.00,0,0
+AEK Athens,2026-09-08,19:45 (12:45),League phase,Tue,Home,W,1,0,at LASK,1,18,4,22.2,0.06,0.25,0,0
+AEK Athens,2026-10-14,20:00 (15:00),League phase,Wed,Away,L,1,3,ua Shakhtar D.,1,13,3,23.1,0.08,0.33,0,0
+AEK Athens,2026-10-20,20:00 (15:00),League phase,Tue,Away,L,1,5,eng Manchester City,1,11,3,27.3,0.09,0.33,0,0
+AEK Athens,2026-11-04,19:45 (12:45),League phase,Wed,Home,L,2,3,es Real Madrid,2,9,5,55.6,0.22,0.40,0,0
+AEK Athens,2026-11-24,21:00 (15:00),League phase,Tue,Away,L,0,1,it Como,0,7,3,42.9,0.00,0.00,0,0
+AEK Athens,2026-12-08,22:00 (15:00),League phase,Tue,Home,D,3,3,tr Galatasaray,3,14,5,35.7,0.21,0.60,1,1
+Feyenoord,2026-09-09,18:45 (12:45),League phase,Wed,Away,L,1,5,es Barcelona,1,4,2,50.0,0.25,0.50,0,0
+Feyenoord,2026-10-14,18:45 (12:45),League phase,Wed,Home,W,3,2,it Como,2,13,5,38.5,0.15,0.40,0,0
+Feyenoord,2026-10-21,21:00 (15:00),League phase,Wed,Away,L,0,1,es Real Betis,0,12,2,16.7,0.00,0.00,0,0
+Feyenoord,2026-11-03,21:00 (15:00),League phase,Tue,Home,L,0,3,it Inter,0,11,2,18.2,0.00,0.00,0,0
+Feyenoord,2026-11-24,21:00 (15:00),League phase,Tue,Home,L,0,1,pt Porto,0,21,7,33.3,0.00,0.00,0,0
+Feyenoord,2026-12-08,18:45 (12:45),League phase,Tue,Away,L,2,3,no Viking,2,21,6,28.6,0.10,0.33,0,0
+Sabah FK,2026-09-10,20:00 (15:00),League phase,Thu,Away,L,0,4,eng Manchester Utd,0,11,0,0.0,0.00,,0,0
+Sabah FK,2026-10-13,20:45 (12:45),League phase,Tue,Home,W,2,0,cz Slavia Prague,2,13,6,46.2,0.15,0.33,0,0
+Sabah FK,2026-10-20,20:45 (12:45),League phase,Tue,Home,L,1,2,de Dortmund,1,13,4,30.8,0.08,0.25,0,0
+Sabah FK,2026-11-04,21:00 (15:00),League phase,Wed,Away,L,1,4,no Viking,1,16,4,25.0,0.06,0.25,0,0
+Sabah FK,2026-11-25,21:45 (12:45),League phase,Wed,Home,L,1,4,es Barcelona,1,8,3,37.5,0.13,0.33,0,0
+Sabah FK,2026-12-08,18:45 (12:45),League phase,Tue,Away,L,2,4,es Villarreal,2,14,6,42.9,0.14,0.33,0,0
+Slovan Bratislava,2026-09-09,21:00 (15:00),League phase,Wed,Away,L,1,6,fr Paris SG,1,9,4,44.4,0.11,0.25,0,0
+Slovan Bratislava,2026-10-14,21:00 (15:00),League phase,Wed,Home,L,0,3,de Stuttgart,0,15,1,6.7,0.00,0.00,0,0
+Slovan Bratislava,2026-10-20,21:00 (15:00),League phase,Tue,Away,L,0,4,it Roma,0,1,0,0.0,0.00,,0,0
+Slovan Bratislava,2026-11-03,21:00 (15:00),League phase,Tue,Away,L,0,4,at LASK,0,7,5,71.4,0.00,0.00,0,0
+Slovan Bratislava,2026-11-24,21:00 (15:00),League phase,Tue,Home,L,0,2,es Real Betis,0,12,2,16.7,0.00,0.00,0,0
+Slovan Bratislava,2026-12-09,18:45 (12:45),League phase,Wed,Home,L,0,3,ua Shakhtar D.,0,8,1,12.5,0.00,0.00,0,0
