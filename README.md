@@ -8,8 +8,9 @@ Work in progress. Last update: after Matchday 6.
 
 - [x] Data collection (after Matchday 6)
 - [x] Data cleaning (Excel)
-- [ ] Feature engineering (pandas), in progress
-- [ ] Team strength score
+- [x] Feature engineering (pandas)
+- [x] Team strength score (v1: hand-picked weights)
+- [ ] Learn the weights from match results
 - [ ] Match predictions and tournament simulation
 
 ## Data
